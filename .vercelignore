@@ -1,0 +1,7 @@
+# keep the upload under the Hobby 100 MB limit: only code, frontend and the gzipped db
+data/
+archive/
+_to_delete/
+.venv/
+**/__pycache__/
+backend/glsearch.db
